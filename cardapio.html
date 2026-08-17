@@ -1,0 +1,2013 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tomodachi Oriental Food | Cardápio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="cardapio.css">
+
+</head>
+
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="background-overlay"></div>
+
+
+   
+    <header class="header">
+
+        <a href="index.html" class="logo-small">
+
+            <img
+                src="assets/logo.png"
+                alt="Tomodachi Oriental Food">
+
+        </a>
+
+
+        <nav class="floating-menu">
+
+            <a href="#cardapio">
+                CARDÁPIO
+            </a>
+
+            <a href="#sobre">
+                SOBRE NÓS
+            </a>
+
+
+            <button
+                class="cart-button"
+                onclick="abrirCarrinho()">
+
+                🛒
+
+                <span id="cart-count">
+                    0
+                </span>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+
+    <main>
+
+
+       
+        <section class="menu-hero">
+
+            <span>
+                TOMODACHI
+            </span>
+
+            <h1>
+                Nosso Cardápio
+            </h1>
+
+            <div class="red-line"></div>
+
+            <p>
+                Sabores orientais preparados com carinho para você.
+                Escolha seus pratos e faça seu pedido pelo WhatsApp.
+            </p>
+
+        </section>
+
+
+       
+        <div class="category-menu">
+
+            <button
+                class="category-button active"
+                onclick="mostrarCategoria('oriental', this)">
+
+                Comida Oriental
+
+            </button>
+
+
+            <button
+                class="category-button"
+                onclick="mostrarCategoria('yakisoba', this)">
+
+                Yakisoba
+
+            </button>
+
+
+            <button
+                class="category-button"
+                onclick="mostrarCategoria('pasteis', this)">
+
+                Pastéis Tradicionais
+
+            </button>
+
+
+            <button
+                class="category-button"
+                onclick="mostrarCategoria('doces', this)">
+
+                Doces
+
+            </button>
+
+
+            <button
+                class="category-button"
+                onclick="mostrarCategoria('porcoes', this)">
+
+                Porções
+
+            </button>
+
+
+            <button
+                class="category-button"
+                onclick="mostrarCategoria('bebidas', this)">
+
+                Bebidas
+
+            </button>
+
+
+            <button
+                class="category-button"
+                onclick="mostrarCategoria('sucos', this)">
+
+                Sucos de Polpa
+
+            </button>
+
+        </div>
+
+
+        
+
+        <section
+            class="menu-category active-category"
+            id="oriental">
+
+
+            <div class="category-title">
+
+                <span>
+                    01
+                </span>
+
+                <h2>
+                    Comida Oriental
+                </h2>
+
+                <p>
+                    Sabores tradicionais da culinária oriental.
+                </p>
+
+            </div>
+
+
+           
+
+            <div class="products-grid">
+
+
+         
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="karague.jpg"
+                            alt="Karague">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague
+                        </h3>
+
+                        <p>
+                            Frango empanado ao estilo oriental,
+                            crocante por fora e suculento por dentro.
+                            (6 UNIDADES)
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="frangocoreano.jpg"
+                            alt="Frango Coreano">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Frango Coreano
+                        </h3>
+
+                        <p>
+                            Sobrecoxa de frango com molho
+                            apimentado agridoce, cebolinha e gergelim.
+                            (6 UNIDADES)
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 29,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Frango Coreano', 29.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="hotroll.jpg"
+                            alt="Prato Oriental 3">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                           Hot Roll
+                        </h3>
+
+                        <p>
+                           Salmão grelhado, cream chesse, cebolinha, gergelim e molho. (4 UNIDADES)
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 18,00
+                            </strong>
+
+                            <button
+    onclick="abrirSaboresHotRoll()">
+    Adicionar
+</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+              
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 4">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague Tradicional
+                        </h3>
+
+                        <p>
+                            Frango crocante preparado ao estilo
+                            oriental tradicional.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague Tradicional', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 05 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 5">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague Crocante
+                        </h3>
+
+                        <p>
+                            Frango empanado crocante por fora
+                            e suculento por dentro.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague Crocante', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 06 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 6">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague da Casa
+                        </h3>
+
+                        <p>
+                            Uma versão especial do tradicional
+                            frango empanado oriental.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague da Casa', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 07 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 7">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague Premium
+                        </h3>
+
+                        <p>
+                            Frango empanado com tempero
+                            especial da casa.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague Premium', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 08 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 8">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague Especial da Casa
+                        </h3>
+
+                        <p>
+                            Frango empanado acompanhado
+                            de molho especial.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague Especial da Casa', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 09 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 9">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 9
+                        </h3>
+
+                        <p>
+                            Frango empanado ao estilo oriental,
+                            servido crocante.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 9', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 10 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 10">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 10
+                        </h3>
+
+                        <p>
+                            Frango empanado com tempero
+                            oriental especial.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 10', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 11 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 11">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 11
+                        </h3>
+
+                        <p>
+                            Frango crocante preparado
+                            especialmente para você.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 11', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 12 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 12">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 12
+                        </h3>
+
+                        <p>
+                            Frango empanado crocante
+                            com sabor oriental.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 12', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 13 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 13">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 13
+                        </h3>
+
+                        <p>
+                            Frango empanado preparado
+                            ao estilo oriental.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 13', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 14 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 14">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 14
+                        </h3>
+
+                        <p>
+                            Frango empanado crocante
+                            e suculento.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 14', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 15 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 15">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 15
+                        </h3>
+
+                        <p>
+                            Frango empanado com sabor
+                            especial da culinária oriental.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 15', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 16 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 16">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 16
+                        </h3>
+
+                        <p>
+                            Frango crocante com preparo
+                            inspirado na culinária oriental.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 16', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 17 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 17">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 17
+                        </h3>
+
+                        <p>
+                            Frango empanado preparado
+                            com temperos especiais.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 17', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 18 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 18">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 18
+                        </h3>
+
+                        <p>
+                            Frango empanado crocante
+                            ao estilo oriental.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 18', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 19 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 19">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 19
+                        </h3>
+
+                        <p>
+                            Frango empanado com preparo
+                            artesanal.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 19', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 20 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 20">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 20
+                        </h3>
+
+                        <p>
+                            Frango crocante preparado
+                            com cuidado e sabor.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 20', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 21 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 21">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 21
+                        </h3>
+
+                        <p>
+                            Frango empanado ao estilo
+                            tradicional oriental.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 21', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRATO 22 -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 22">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 22
+                        </h3>
+
+                        <p>
+                            Frango empanado crocante
+                            e preparado na hora.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 22', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+           
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 23">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 23
+                        </h3>
+
+                        <p>
+                            Frango crocante com tempero
+                            especial da casa.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 23', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/karague.jpg"
+                            alt="Prato Oriental 24">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            ORIENTAL
+                        </span>
+
+                        <h3>
+                            Karague 24
+                        </h3>
+
+                        <p>
+                            Frango empanado preparado
+                            especialmente para você.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 25,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Karague 24', 25.00)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        
+
+        <section
+            class="menu-category"
+            id="yakisoba">
+
+
+            <div class="category-title">
+
+                <span>
+                    02
+                </span>
+
+                <h2>
+                    Yakisoba
+                </h2>
+
+                <p>
+                    Yakisobas preparados na hora.
+                </p>
+
+            </div>
+
+
+            <div class="products-grid">
+
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/pratos/yakisoba.png"
+                            alt="Yakisoba">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            TRADICIONAL
+                        </span>
+
+                        <h3>
+                            Yakisoba
+                        </h3>
+
+                        <p>
+                            Macarrão oriental com legumes
+                            e molho especial.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 00,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Yakisoba', 0)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <section
+            class="menu-category"
+            id="pasteis">
+
+
+            <div class="category-title">
+
+                <span>
+                    03
+                </span>
+
+                <h2>
+                    Pastéis Tradicionais
+                </h2>
+
+                <p>
+                    Pastéis crocantes e recheados.
+                </p>
+
+            </div>
+
+
+            <div class="products-grid">
+
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/pratos/pastel.png"
+                            alt="Pastel">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            TRADICIONAL
+                        </span>
+
+                        <h3>
+                            Pastel
+                        </h3>
+
+                        <p>
+                            Escolha seu recheio favorito.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 00,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Pastel', 0)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        
+
+        <section
+            class="menu-category"
+            id="doces">
+
+
+            <div class="category-title">
+
+                <span>
+                    04
+                </span>
+
+                <h2>
+                    Doces
+                </h2>
+
+                <p>
+                    Para finalizar seu pedido com muito sabor.
+                </p>
+
+            </div>
+
+
+            <div class="products-grid">
+
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/pratos/doce.png"
+                            alt="Doce">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            SOBREMESA
+                        </span>
+
+                        <h3>
+                            Doce
+                        </h3>
+
+                        <p>
+                            Deliciosa sobremesa.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 00,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Doce', 0)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+       
+        <section
+            class="menu-category"
+            id="porcoes">
+
+
+            <div class="category-title">
+
+                <span>
+                    05
+                </span>
+
+                <h2>
+                    Porções
+                </h2>
+
+                <p>
+                    Porções perfeitas para compartilhar.
+                </p>
+
+            </div>
+
+
+            <div class="products-grid">
+
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/pratos/porcao.png"
+                            alt="Porção">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            PARA COMPARTILHAR
+                        </span>
+
+                        <h3>
+                            Porção
+                        </h3>
+
+                        <p>
+                            Uma deliciosa opção para
+                            acompanhar sua refeição.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 00,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Porção', 0)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+      
+        <section
+            class="menu-category"
+            id="bebidas">
+
+
+            <div class="category-title">
+
+                <span>
+                    06
+                </span>
+
+                <h2>
+                    Bebidas
+                </h2>
+
+                <p>
+                    Bebidas para acompanhar seu pedido.
+                </p>
+
+            </div>
+
+
+            <div class="products-grid">
+
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/pratos/bebida.png"
+                            alt="Bebida">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            BEBIDAS
+                        </span>
+
+                        <h3>
+                            Bebida
+                        </h3>
+
+                        <p>
+                            Escolha sua bebida.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 00,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Bebida', 0)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <section
+            class="menu-category"
+            id="sucos">
+
+
+            <div class="category-title">
+
+                <span>
+                    07
+                </span>
+
+                <h2>
+                    Sucos de Polpa
+                </h2>
+
+                <p>
+                    Sucos preparados na hora.
+                </p>
+
+            </div>
+
+
+            <div class="products-grid">
+
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="assets/pratos/suco.png"
+                            alt="Suco de polpa">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>
+                            NATURAL
+                        </span>
+
+                        <h3>
+                            Suco de Polpa
+                        </h3>
+
+                        <p>
+                            Escolha o sabor do seu suco.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                R$ 00,00
+                            </strong>
+
+                            <button
+                                onclick="adicionarCarrinho('Suco de Polpa', 0)">
+
+                                Adicionar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <div
+        class="cart-overlay"
+        id="cart-overlay"
+        onclick="fecharCarrinho(event)">
+
+
+        <div
+            class="cart-modal"
+            onclick="event.stopPropagation()">
+
+
+            <button
+                class="close-cart"
+                onclick="fecharCarrinho()">
+
+                ×
+
+            </button>
+
+
+            <div class="cart-header">
+
+                <span>
+                    SEU PEDIDO
+                </span>
+
+                <h2>
+                    Carrinho
+                </h2>
+
+            </div>
+
+
+            <div
+                class="cart-items"
+                id="cart-items">
+
+
+                <div class="empty-cart">
+
+                    <span>
+                        🛒
+                    </span>
+
+                    <p>
+                        Seu carrinho está vazio.
+                    </p>
+
+                    <small>
+                        Adicione seus pratos favoritos.
+                    </small>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="cart-footer">
+
+
+                <div class="cart-total">
+
+                    <span>
+                        Total
+                    </span>
+
+                    <strong id="cart-total">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+
+                <button
+                    class="whatsapp-button"
+                    onclick="fazerPedido()">
+
+                    FAZER PEDIDO PELO WHATSAPP
+
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <footer id="sobre">
+
+
+        <div class="footer-logo">
+
+            <img
+                src="logoo1.jpg"
+                alt="Tomodachi Oriental Food">
+
+        </div>
+
+
+        <p>
+            TOMODACHI ORIENTAL FOOD
+        </p>
+
+
+        <span>
+            Sabores que aproximam pessoas.
+        </span>
+
+
+    </footer>
+
+
+    <script src="cardapio.js"></script>
+    
+<!-- POP-UP HOT ROLL -->
+
+<div class="flavor-overlay" id="flavor-overlay">
+
+    <div class="flavor-modal">
+
+        <button
+            class="close-flavor"
+            onclick="fecharSaboresHotRoll()">
+            ×
+        </button>
+
+        <div class="flavor-header">
+
+            <span>HOT ROLL</span>
+
+            <h2>Escolha uma das opções</h2>
+
+            <p>
+                Obrigatório
+            </p>
+
+        </div>
+
+
+        <div class="flavor-options">
+
+            <button
+                onclick="selecionarHotRoll('Hot Roll Tradicional 4 Unidades', 18.00)">
+                
+                <span>Tradicional 4 Unidades</span>
+
+                <strong>R$ 18,00</strong>
+
+            </button>
+
+
+            <button
+                onclick="selecionarHotRoll('Hot Roll Tradicional 8 Unidades', 35.00)">
+                
+                <span>Tradicional 8 Unidades</span>
+
+                <strong>R$ 35,00</strong>
+
+            </button>
+
+
+            <button
+                onclick="selecionarHotRoll('Hot Roll Doritos 4 Unidades', 18.00)">
+                
+                <span>Doritos 4 Unidades</span>
+
+                <strong>R$ 18,00</strong>
+
+            </button>
+
+
+            <button
+                onclick="selecionarHotRoll('Hot Roll Doritos 8 Unidades', 35.00)">
+                
+                <span>Doritos 8 Unidades</span>
+
+                <strong>R$ 35,00</strong>
+
+            </button>
+
+
+            <button
+                onclick="selecionarHotRoll('Hot Roll Coreano 4 Unidades', 18.00)">
+                
+                <span>Coreano 4 Unidades</span>
+
+                <strong>R$ 18,00</strong>
+
+            </button>
+
+
+            <button
+                onclick="selecionarHotRoll('Hot Roll Coreano 8 Unidades', 35.00)">
+                
+                <span>Coreano 8 Unidades</span>
+
+                <strong>R$ 35,00</strong>
+
+            </button>
+
+
+            <button
+                onclick="selecionarHotRoll('Hot Roll Alho Frito 4 Unidades', 18.00)">
+                
+                <span>Alho Frito 4 Unidades</span>
+
+                <strong>R$ 18,00</strong>
+
+            </button>
+
+
+            <button
+                onclick="selecionarHotRoll('Hot Roll Alho Frito 8 Unidades', 35.00)">
+                
+                <span>Alho Frito 8 Unidades</span>
+
+                <strong>R$ 35,00</strong>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
